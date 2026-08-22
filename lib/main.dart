@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:expense_tracker/modals/expenses.dart';
+import 'package:flutter/services.dart';
 
 var kColorScheme = ColorScheme.fromSeed(
   seedColor: const Color.fromARGB(255, 2, 1, 63),
@@ -9,6 +10,9 @@ var kDarkColorScheme = ColorScheme.fromSeed(
   seedColor: Color.fromARGB(233, 1, 1, 26),
 );
 void main() {
+  // WidgetsFlutterBinding.ensureInitialized();
+  // SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp])
+  //     .then((fn) {
   runApp(
     MaterialApp(
       darkTheme: ThemeData.dark().copyWith(
@@ -54,4 +58,5 @@ void main() {
       home: Expenses(),
     ),
   );
+  // });
 }
